@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Базовая тема (берем стандартную AppCompat, она есть всегда) -->
+    <style name="Base.Theme.Kubik" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Цвет статус-бара (шапки телефона) -->
+        <item name="android:statusBarColor">@color/pink_dark</item>
+        <!-- Цвет фона всего приложения -->
+        <item name="android:windowBackground">@color/bg_cream</item>
+    </style>
+
+    <style name="Theme.Kubik" parent="Base.Theme.Kubik" />
+</resources>

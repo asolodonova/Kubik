@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные розовые тона -->
+    <color name="pink_primary">#F7A0B8</color>
+    <color name="pink_dark">#DA6C81</color>
+    <color name="pink_light">#FBB6C4</color>
+    <color name="pink_baby">#FDD0D1</color>
+
+    <!-- Фоны -->
+    <color name="bg_cream">#FAF5EC</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Дополнительные -->
+    <color name="yellow_soft">#FBFDC6</color>
+    <color name="text_main">#4A3B3C</color>
+    <color name="text_light">#8A7A7B</color>
+    <color name="bg_dark">#1E1E1E</color>
+    <color name="text_light_dark">#E0E0E0</color>
+</resources>
